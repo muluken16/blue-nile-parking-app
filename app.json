@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "BlueNile Parking",
+    "slug": "bluenile-parking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1A4FA3",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app uses location to find nearby parking spots.",
+        "NSCameraUsageDescription": "This app uses camera to scan QR codes for quick parking booking."
+      }
+    },
+    "android": {
+      "backgroundColor": "#1A4FA3",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow BlueNile Parking to use your location to find nearby parking spots."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow BlueNile Parking to access your camera to scan QR codes."
+        }
+      ]
+    ]
+  }
+}
